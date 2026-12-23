@@ -1,0 +1,37 @@
+name: Update Tide Watch
+
+on:
+  schedule:
+    # 07:23 and 19:23 UTC: the second run lands after California's morning high tides
+    - cron: "23 7,19 * * *"
+  workflow_dispatch: {}   # adds a "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install pandas
+        run: pip install pandas
+
+      - name: Fetch NOAA data
+        run: bash fetch.sh
+
+      - name: Build the page
+        run: python build.py
+
+      - name: Commit new data and page
+        run: |
+          git config user.name "tide-watch-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data docs logs
+          git diff --cached --quiet || git commit -m "Data update $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

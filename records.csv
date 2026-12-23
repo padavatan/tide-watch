@@ -1,0 +1,11 @@
+station_id,date,height_ft_mhhw,note,source_url
+9410170,2026-10-27,2.80,All-time high at the time,https://oceanservice.noaa.gov/news/nov26/california-record-water-levels.html
+9410230,2026-10-27,2.65,All-time high at the time,https://oceanservice.noaa.gov/news/nov26/california-record-water-levels.html
+9410660,2026-10-27,2.70,All-time high,https://oceanservice.noaa.gov/news/nov26/california-record-water-levels.html
+9411340,2026-10-27,2.65,All-time high at the time,https://oceanservice.noaa.gov/news/nov26/california-record-water-levels.html
+9410170,2026-11-25,2.93,New all-time high,https://oceanservice.noaa.gov/news/nov26/california-record-water-levels.html
+9410230,2026-11-25,2.79,New all-time high,https://oceanservice.noaa.gov/news/nov26/california-record-water-levels.html
+9410660,2026-11-25,2.70,Tied the October record,https://oceanservice.noaa.gov/news/nov26/california-record-water-levels.html
+9411340,2026-11-25,2.82,New all-time high,https://oceanservice.noaa.gov/news/nov26/california-record-water-levels.html
+9413450,2026-11-25,2.70,"New all-time high per NOAA; this page's 6-minute peak is 2.58 ft, and the difference is not yet explained",https://oceanservice.noaa.gov/news/nov26/california-record-water-levels.html
+9416841,2026-11-25,3.35,"New all-time high per NOAA; this page's 6-minute peak is 3.16 ft, and the difference is not yet explained",https://oceanservice.noaa.gov/news/nov26/california-record-water-levels.html
